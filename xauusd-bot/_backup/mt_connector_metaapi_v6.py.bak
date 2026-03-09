@@ -1,0 +1,225 @@
+"""
+mt_connector.py — MetaApi Direct MT5 Connector v6.0
+====================================================
+Bezpośrednie połączenie z MetaTrader 5 przez MetaApi Cloud.
+Zero copiera, zero bridge'a — wszystko przez API z bota.
+"""
+
+import asyncio
+import logging
+from dataclasses import dataclass, field
+from typing import Optional, List, Dict, Any
+
+from metaapi_cloud_sdk import MetaApi
+
+logger = logging.getLogger(__name__)
+
+
+@dataclass
+class AccountInfo:
+    balance: float = 0.0
+    equity: float = 0.0
+    margin: float = 0.0
+    free_margin: float = 0.0
+    margin_level: float = 0.0
+    leverage: int = 0
+    currency: str = "USD"
+    server: str = ""
+    name: str = ""
+    login: str = ""
+    connected: bool = False
+
+
+@dataclass
+class Position:
+    id: str = ""
+    symbol: str = ""
+    type: str = ""
+    volume: float = 0.0
+    open_price: float = 0.0
+    current_price: float = 0.0
+    sl: float = 0.0
+    tp: float = 0.0
+    profit: float = 0.0
+    swap: float = 0.0
+    pips: float = 0.0
+
+
+class MTConnector:
+    """Direct MT5 connection via MetaApi Cloud."""
+
+    def __init__(self):
+        self._api: Optional[MetaApi] = None
+        self._account = None
+        self._connection = None
+        self._token: str = ""
+        self._account_id: str = ""
+        self._connected: bool = False
+
+    @property
+    def is_connected(self) -> bool:
+        return self._connected and self._connection is not None
+
+    async def connect(self, token: str, account_id: str) -> str:
+        try:
+            self._token = token
+            self._account_id = account_id
+            self._api = MetaApi(token)
+            self._account = await self._api.metatrader_account_api.get_account(account_id)
+
+            if self._account.state != 'DEPLOYED':
+                await self._account.deploy()
+
+            await self._account.wait_connected(timeout_in_seconds=60)
+
+            self._connection = self._account.get_streaming_connection()
+            await self._connection.connect()
+            await self._connection.wait_synchronized(timeout_in_seconds=60)
+
+            self._connected = True
+            info = self._connection.terminal_state
+            acct = info.account_information or {}
+            server = acct.get('server', '')
+            login = acct.get('login', '')
+            balance = acct.get('balance', 0)
+            logger.info(f"Connected to MT5: {server} #{login}")
+            return (
+                f"✅ Połączono z MetaTrader 5!\n\n"
+                f"🏦 Serwer: {server}\n"
+                f"👤 Login: {login}\n"
+                f"💰 Balance: ${balance:,.2f}"
+            )
+        except Exception as e:
+            self._connected = False
+            logger.error(f"MT5 connection failed: {e}")
+            return f"❌ Błąd połączenia:\n{e}"
+
+    async def disconnect(self):
+        try:
+            if self._connection:
+                await self._connection.close()
+            if self._account:
+                await self._account.undeploy()
+        except Exception as e:
+            logger.error(f"Disconnect error: {e}")
+        self._connected = False
+        self._connection = None
+        self._account = None
+
+    async def get_account_info(self) -> Optional[AccountInfo]:
+        if not self.is_connected:
+            return None
+        try:
+            info = self._connection.terminal_state.account_information
+            if not info:
+                return None
+            return AccountInfo(
+                balance=info.get('balance', 0),
+                equity=info.get('equity', 0),
+                margin=info.get('margin', 0),
+                free_margin=info.get('freeMargin', 0),
+                margin_level=info.get('marginLevel', 0),
+                leverage=info.get('leverage', 0),
+                currency=info.get('currency', 'USD'),
+                server=info.get('server', ''),
+                name=info.get('name', ''),
+                login=str(info.get('login', '')),
+                connected=True,
+            )
+        except Exception as e:
+            logger.error(f"Account info error: {e}")
+            return None
+
+    async def get_positions(self) -> List[Position]:
+        if not self.is_connected:
+            return []
+        try:
+            positions = self._connection.terminal_state.positions
+            result = []
+            for p in positions:
+                sym = p.get('symbol', '').upper()
+                if 'XAU' not in sym and 'GOLD' not in sym:
+                    continue
+                ptype = "BUY" if p.get('type') == 'POSITION_TYPE_BUY' else "SELL"
+                op = p.get('openPrice', 0)
+                cp = p.get('currentPrice', 0)
+                pips = (cp - op) * 10 if ptype == "BUY" else (op - cp) * 10
+                result.append(Position(
+                    id=str(p.get('id', '')),
+                    symbol=p.get('symbol', ''),
+                    type=ptype,
+                    volume=p.get('volume', 0),
+                    open_price=op,
+                    current_price=cp,
+                    sl=p.get('stopLoss', 0),
+                    tp=p.get('takeProfit', 0),
+                    profit=p.get('profit', 0),
+                    swap=p.get('swap', 0),
+                    pips=round(pips, 1),
+                ))
+            return result
+        except Exception as e:
+            logger.error(f"Positions error: {e}")
+            return []
+
+    async def open_trade(self, direction: str, volume: float,
+                         sl_price: float, tp_price: float) -> Dict[str, Any]:
+        if not self.is_connected:
+            return {'success': False, 'message': 'Nie połączono z MT5'}
+        try:
+            if direction == 'BUY':
+                result = await self._connection.create_market_buy_order(
+                    'XAUUSD', volume, sl_price, tp_price
+                )
+            else:
+                result = await self._connection.create_market_sell_order(
+                    'XAUUSD', volume, sl_price, tp_price
+                )
+            oid = result.get('orderId', result.get('positionId', '?'))
+            logger.info(f"Trade: {direction} {volume} XAUUSD SL:{sl_price} TP:{tp_price} #{oid}")
+            return {'success': True, 'order_id': str(oid),
+                    'message': f"✅ {direction} {volume} lot XAUUSD\nOrder #{oid}"}
+        except Exception as e:
+            logger.error(f"Trade error: {e}")
+            return {'success': False, 'message': f"❌ {e}"}
+
+    async def close_position(self, position_id: str) -> Dict[str, Any]:
+        if not self.is_connected:
+            return {'success': False, 'message': 'Nie połączono'}
+        try:
+            await self._connection.close_position(str(position_id))
+            return {'success': True, 'message': f"✅ Zamknięto #{position_id}"}
+        except Exception as e:
+            return {'success': False, 'message': f"❌ {e}"}
+
+    async def close_all(self) -> str:
+        positions = await self.get_positions()
+        if not positions:
+            return "Brak otwartych pozycji"
+        ok, fail = 0, 0
+        for p in positions:
+            r = await self.close_position(p.id)
+            if r['success']:
+                ok += 1
+            else:
+                fail += 1
+        return f"Zamknięto {ok}" + (f", błędy: {fail}" if fail else "")
+
+    async def modify_position(self, position_id: str,
+                               sl: float = None, tp: float = None) -> Dict[str, Any]:
+        if not self.is_connected:
+            return {'success': False, 'message': 'Nie połączono'}
+        try:
+            await self._connection.modify_position(str(position_id), stop_loss=sl, take_profit=tp)
+            return {'success': True, 'message': f"✅ Zmodyfikowano #{position_id}"}
+        except Exception as e:
+            return {'success': False, 'message': f"❌ {e}"}
+
+
+_connector: Optional[MTConnector] = None
+
+def get_connector() -> MTConnector:
+    global _connector
+    if _connector is None:
+        _connector = MTConnector()
+    return _connector

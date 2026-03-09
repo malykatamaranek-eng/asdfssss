@@ -1,0 +1,136 @@
+nohup: ignoring input
+2026-03-09 05:44:44,124 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-09 05:44:44,147 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getMe "HTTP/1.1 200 OK"
+2026-03-09 05:44:44,156 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/deleteWebhook "HTTP/1.1 200 OK"
+2026-03-09 05:44:44,158 - apscheduler.scheduler - INFO - Added job "alert_dispatcher" to job store "default"
+2026-03-09 05:44:44,158 - apscheduler.scheduler - INFO - Scheduler started
+2026-03-09 05:44:44,158 - telegram.ext.Application - INFO - Application started
+2026-03-09 05:44:54,135 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:44:59 UTC)" (scheduled at 2026-03-09 05:44:54.124135+00:00)
+2026-03-09 05:44:54,135 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:44:59 UTC)" executed successfully
+2026-03-09 05:44:54,170 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:44:59,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:04 UTC)" (scheduled at 2026-03-09 05:44:59.124135+00:00)
+2026-03-09 05:44:59,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:04 UTC)" executed successfully
+2026-03-09 05:45:04,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:09 UTC)" (scheduled at 2026-03-09 05:45:04.124135+00:00)
+2026-03-09 05:45:04,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:09 UTC)" executed successfully
+2026-03-09 05:45:04,177 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:45:09,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:14 UTC)" (scheduled at 2026-03-09 05:45:09.124135+00:00)
+2026-03-09 05:45:09,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:14 UTC)" executed successfully
+2026-03-09 05:45:14,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:19 UTC)" (scheduled at 2026-03-09 05:45:14.124135+00:00)
+2026-03-09 05:45:14,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:19 UTC)" executed successfully
+2026-03-09 05:45:14,182 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:45:19,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:24 UTC)" (scheduled at 2026-03-09 05:45:19.124135+00:00)
+2026-03-09 05:45:19,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:24 UTC)" executed successfully
+2026-03-09 05:45:24,125 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:29 UTC)" (scheduled at 2026-03-09 05:45:24.124135+00:00)
+2026-03-09 05:45:24,126 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:29 UTC)" executed successfully
+2026-03-09 05:45:24,187 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:45:29,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:34 UTC)" (scheduled at 2026-03-09 05:45:29.124135+00:00)
+2026-03-09 05:45:29,131 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:34 UTC)" executed successfully
+2026-03-09 05:45:34,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:39 UTC)" (scheduled at 2026-03-09 05:45:34.124135+00:00)
+2026-03-09 05:45:34,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:39 UTC)" executed successfully
+2026-03-09 05:45:34,193 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:45:39,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:44 UTC)" (scheduled at 2026-03-09 05:45:39.124135+00:00)
+2026-03-09 05:45:39,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:44 UTC)" executed successfully
+2026-03-09 05:45:44,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:49 UTC)" (scheduled at 2026-03-09 05:45:44.124135+00:00)
+2026-03-09 05:45:44,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:49 UTC)" executed successfully
+2026-03-09 05:45:44,199 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:45:49,133 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:54 UTC)" (scheduled at 2026-03-09 05:45:49.124135+00:00)
+2026-03-09 05:45:49,133 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:54 UTC)" executed successfully
+2026-03-09 05:45:54,131 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:59 UTC)" (scheduled at 2026-03-09 05:45:54.124135+00:00)
+2026-03-09 05:45:54,131 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:45:59 UTC)" executed successfully
+2026-03-09 05:45:54,204 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:45:59,128 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:04 UTC)" (scheduled at 2026-03-09 05:45:59.124135+00:00)
+2026-03-09 05:45:59,128 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:04 UTC)" executed successfully
+2026-03-09 05:46:04,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:09 UTC)" (scheduled at 2026-03-09 05:46:04.124135+00:00)
+2026-03-09 05:46:04,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:09 UTC)" executed successfully
+2026-03-09 05:46:04,209 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:46:09,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:14 UTC)" (scheduled at 2026-03-09 05:46:09.124135+00:00)
+2026-03-09 05:46:09,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:14 UTC)" executed successfully
+2026-03-09 05:46:14,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:19 UTC)" (scheduled at 2026-03-09 05:46:14.124135+00:00)
+2026-03-09 05:46:14,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:19 UTC)" executed successfully
+2026-03-09 05:46:14,214 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:46:19,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:24 UTC)" (scheduled at 2026-03-09 05:46:19.124135+00:00)
+2026-03-09 05:46:19,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:24 UTC)" executed successfully
+2026-03-09 05:46:24,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:29 UTC)" (scheduled at 2026-03-09 05:46:24.124135+00:00)
+2026-03-09 05:46:24,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:29 UTC)" executed successfully
+2026-03-09 05:46:24,220 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:46:29,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:34 UTC)" (scheduled at 2026-03-09 05:46:29.124135+00:00)
+2026-03-09 05:46:29,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:34 UTC)" executed successfully
+2026-03-09 05:46:34,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:39 UTC)" (scheduled at 2026-03-09 05:46:34.124135+00:00)
+2026-03-09 05:46:34,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:39 UTC)" executed successfully
+2026-03-09 05:46:34,225 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:46:39,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:44 UTC)" (scheduled at 2026-03-09 05:46:39.124135+00:00)
+2026-03-09 05:46:39,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:44 UTC)" executed successfully
+2026-03-09 05:46:44,128 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:49 UTC)" (scheduled at 2026-03-09 05:46:44.124135+00:00)
+2026-03-09 05:46:44,129 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:49 UTC)" executed successfully
+2026-03-09 05:46:44,231 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:46:49,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:54 UTC)" (scheduled at 2026-03-09 05:46:49.124135+00:00)
+2026-03-09 05:46:49,129 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:54 UTC)" executed successfully
+2026-03-09 05:46:54,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:59 UTC)" (scheduled at 2026-03-09 05:46:54.124135+00:00)
+2026-03-09 05:46:54,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:46:59 UTC)" executed successfully
+2026-03-09 05:46:54,236 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:46:59,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:04 UTC)" (scheduled at 2026-03-09 05:46:59.124135+00:00)
+2026-03-09 05:46:59,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:04 UTC)" executed successfully
+2026-03-09 05:47:04,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:09 UTC)" (scheduled at 2026-03-09 05:47:04.124135+00:00)
+2026-03-09 05:47:04,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:09 UTC)" executed successfully
+2026-03-09 05:47:04,241 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:47:04,792 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:47:05,203 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-03-09 05:47:05,265 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/editMessageText "HTTP/1.1 200 OK"
+2026-03-09 05:47:05,294 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/editMessageText "HTTP/1.1 200 OK"
+2026-03-09 05:47:09,128 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:14 UTC)" (scheduled at 2026-03-09 05:47:09.124135+00:00)
+2026-03-09 05:47:09,128 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:14 UTC)" executed successfully
+2026-03-09 05:47:14,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:19 UTC)" (scheduled at 2026-03-09 05:47:14.124135+00:00)
+2026-03-09 05:47:14,129 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:19 UTC)" executed successfully
+2026-03-09 05:47:14,799 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:47:19,127 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:24 UTC)" (scheduled at 2026-03-09 05:47:19.124135+00:00)
+2026-03-09 05:47:19,128 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:24 UTC)" executed successfully
+2026-03-09 05:47:24,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:29 UTC)" (scheduled at 2026-03-09 05:47:24.124135+00:00)
+2026-03-09 05:47:24,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:29 UTC)" executed successfully
+2026-03-09 05:47:24,804 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:47:29,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:34 UTC)" (scheduled at 2026-03-09 05:47:29.124135+00:00)
+2026-03-09 05:47:29,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:34 UTC)" executed successfully
+2026-03-09 05:47:34,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:39 UTC)" (scheduled at 2026-03-09 05:47:34.124135+00:00)
+2026-03-09 05:47:34,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:39 UTC)" executed successfully
+2026-03-09 05:47:34,810 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:47:39,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:44 UTC)" (scheduled at 2026-03-09 05:47:39.124135+00:00)
+2026-03-09 05:47:39,129 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:44 UTC)" executed successfully
+2026-03-09 05:47:44,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:49 UTC)" (scheduled at 2026-03-09 05:47:44.124135+00:00)
+2026-03-09 05:47:44,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:49 UTC)" executed successfully
+2026-03-09 05:47:44,816 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:47:49,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:54 UTC)" (scheduled at 2026-03-09 05:47:49.124135+00:00)
+2026-03-09 05:47:49,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:54 UTC)" executed successfully
+2026-03-09 05:47:54,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:59 UTC)" (scheduled at 2026-03-09 05:47:54.124135+00:00)
+2026-03-09 05:47:54,129 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:47:59 UTC)" executed successfully
+2026-03-09 05:47:54,822 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:47:59,128 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:04 UTC)" (scheduled at 2026-03-09 05:47:59.124135+00:00)
+2026-03-09 05:47:59,129 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:04 UTC)" executed successfully
+2026-03-09 05:48:04,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:09 UTC)" (scheduled at 2026-03-09 05:48:04.124135+00:00)
+2026-03-09 05:48:04,129 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:09 UTC)" executed successfully
+2026-03-09 05:48:04,827 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:48:09,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:14 UTC)" (scheduled at 2026-03-09 05:48:09.124135+00:00)
+2026-03-09 05:48:09,129 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:14 UTC)" executed successfully
+2026-03-09 05:48:14,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:19 UTC)" (scheduled at 2026-03-09 05:48:14.124135+00:00)
+2026-03-09 05:48:14,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:19 UTC)" executed successfully
+2026-03-09 05:48:14,832 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:48:19,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:24 UTC)" (scheduled at 2026-03-09 05:48:19.124135+00:00)
+2026-03-09 05:48:19,129 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:24 UTC)" executed successfully
+2026-03-09 05:48:24,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:29 UTC)" (scheduled at 2026-03-09 05:48:24.124135+00:00)
+2026-03-09 05:48:24,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:29 UTC)" executed successfully
+2026-03-09 05:48:24,838 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:48:29,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:34 UTC)" (scheduled at 2026-03-09 05:48:29.124135+00:00)
+2026-03-09 05:48:29,129 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:34 UTC)" executed successfully
+2026-03-09 05:48:34,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:39 UTC)" (scheduled at 2026-03-09 05:48:34.124135+00:00)
+2026-03-09 05:48:34,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:39 UTC)" executed successfully
+2026-03-09 05:48:34,845 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:48:39,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:44 UTC)" (scheduled at 2026-03-09 05:48:39.124135+00:00)
+2026-03-09 05:48:39,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:44 UTC)" executed successfully
+2026-03-09 05:48:44,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:49 UTC)" (scheduled at 2026-03-09 05:48:44.124135+00:00)
+2026-03-09 05:48:44,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:49 UTC)" executed successfully
+2026-03-09 05:48:44,850 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:48:49,128 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:54 UTC)" (scheduled at 2026-03-09 05:48:49.124135+00:00)
+2026-03-09 05:48:49,128 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:54 UTC)" executed successfully
+2026-03-09 05:48:54,129 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:59 UTC)" (scheduled at 2026-03-09 05:48:54.124135+00:00)
+2026-03-09 05:48:54,130 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:48:59 UTC)" executed successfully
+2026-03-09 05:48:54,856 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8608013094:AAG0CT9_JA77gzD8kjRSDVwao4B7G_YXCvY/getUpdates "HTTP/1.1 200 OK"
+2026-03-09 05:48:59,130 - apscheduler.executors.default - INFO - Running job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:49:04 UTC)" (scheduled at 2026-03-09 05:48:59.124135+00:00)
+2026-03-09 05:48:59,131 - apscheduler.executors.default - INFO - Job "alert_dispatcher (trigger: interval[0:00:05], next run at: 2026-03-09 05:49:04 UTC)" executed successfully

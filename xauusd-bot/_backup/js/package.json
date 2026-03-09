@@ -1,0 +1,13 @@
+{
+  "name": "xauusd-realtime-monitor",
+  "version": "1.0.0",
+  "description": "Node.js real-time XAUUSD monitoring & WebSocket signal server",
+  "main": "realtime_server.js",
+  "scripts": {
+    "start": "node realtime_server.js",
+    "monitor": "node realtime_server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
